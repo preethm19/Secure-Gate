@@ -26,11 +26,6 @@ data/raw_pdf/
 data/processed/train.bio
 data/processed/stats.json
 
-# Large model files
-backend/custom_phi_model/
-backend/custom_phi_model/*.safetensors
-backend/custom_phi_model/checkpoints/
-
 # Environment variables (local overrides)
 .env
 .env.*
